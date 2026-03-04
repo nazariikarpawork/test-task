@@ -36,6 +36,7 @@ const router = createBrowserRouter([
       { path: '/product-details/:id', element: <ProductDetails /> },
       { path: '/search/:search', element: <SearchResults /> },
 
+
     ]
   },
 ]);
